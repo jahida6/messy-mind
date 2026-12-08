@@ -345,3 +345,59 @@ footer span { color: var(--pink); }
     padding-right: 11px;
   }
 }
+
+/* Amelioration affichage telephone */
+@media screen and (max-width: 560px) {
+  body {
+    font-size: 15px;
+  }
+
+  .main-content {
+    padding: 20px 16px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .page-heading h1 {
+    font-size: 30px;
+  }
+
+  .page-heading .muted {
+    font-size: 14px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dashboard-card {
+    min-height: 120px;
+    padding: 18px;
+  }
+
+  .dashboard-card strong {
+    font-size: 17px;
+  }
+
+  .dashboard-card small {
+    font-size: 12px;
+  }
+
+  .quote-banner p {
+    font-size: 19px;
+  }
+
+  .entry-form,
+  .feature-panel {
+    padding: 18px;
+  }
+}
+
