@@ -150,3 +150,198 @@ footer span { color: var(--pink); }
 .mood-option input { position: absolute; opacity: 0; pointer-events: none; }
 .mood-option span { display: inline-block; padding: 10px 14px; border: 1px solid var(--line); border-radius: 22px; color: var(--muted); background: var(--pink-pale); cursor: pointer; }
 .mood-option input:checked + span { border-color: var(--pink); background: var(--pink-light); color: var(--pink-dark); }
+
+/* =================================
+   MESSY MIND - VERSION MOBILE
+================================= */
+
+@media (max-width: 560px) {
+
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .app-shell {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Menu mobile */
+  .sidebar {
+    width: 100%;
+    padding: 12px;
+    position: relative;
+    height: auto;
+  }
+
+  .brand {
+    font-size: 21px;
+    padding: 0 5px 12px;
+  }
+
+  #mainNav {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 5px;
+    scrollbar-width: none;
+  }
+
+  #mainNav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-link {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  /* Contenu principal */
+  .main-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 18px 14px 25px;
+    min-width: 0;
+  }
+
+  .topbar {
+    margin-bottom: 24px;
+  }
+
+  .page-heading h1 {
+    font-size: 28px;
+    line-height: 1.25;
+  }
+
+  .page-heading .muted {
+    font-size: 12px;
+  }
+
+  .flower-stamp {
+    font-size: 30px;
+  }
+
+  /* Citations */
+  .quote-banner {
+    padding: 25px 16px;
+    margin-bottom: 25px;
+  }
+
+  .quote-banner p {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  /* Cartes d'accueil */
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .dashboard-card {
+    min-width: 0;
+    min-height: 115px;
+    padding: 12px;
+  }
+
+  .dashboard-card strong {
+    font-size: 14px;
+  }
+
+  /* Formulaires */
+  .entry-form,
+  .feature-panel {
+    padding: 16px;
+    border-radius: 15px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  input, textarea {
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  .inline-fields {
+    flex-wrap: wrap;
+  }
+
+  .inline-fields input {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .inline-fields .primary-btn {
+    width: 100%;
+  }
+
+  .primary-btn {
+    max-width: 100%;
+  }
+
+  /* Vision board */
+  .vision-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .vision-card {
+    min-width: 0;
+    padding: 9px;
+  }
+
+  .vision-card img {
+    width: 100%;
+  }
+
+  /* Statistiques */
+  .stats-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .stats-row strong {
+    font-size: 22px;
+  }
+
+  /* Citations et textes longs */
+  .quote-large {
+    padding: 35px 15px;
+  }
+
+  .quote-large p {
+    font-size: 21px;
+    line-height: 1.5;
+  }
+
+  .entry-card {
+    padding: 14px;
+    overflow-wrap: anywhere;
+  }
+
+  footer {
+    padding-top: 30px;
+  }
+}
+
+/* Très petits téléphones */
+@media (max-width: 360px) {
+  .dashboard-grid,
+  .vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading h1 {
+    font-size: 25px;
+  }
+
+  .main-content {
+    padding-left: 11px;
+    padding-right: 11px;
+  }
+}
