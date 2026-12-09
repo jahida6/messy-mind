@@ -1,30 +1,14 @@
-MESSY MIND - PREMIERE VERSION
+MESSY MIND — MISE EN PAGE PREMIÈRE VERSION + TOUTES LES RUBRIQUES
 
-1) Ouvre le dossier messy_mind dans VS Code.
-2) Dans Supabase, crée un projet.
-3) Dans Supabase > SQL Editor, ouvre database.sql, copie son contenu et exécute-le.
-4) Dans Supabase > Project Settings > API, copie :
-   - Project URL
-   - anon/public key
-5) Colle ces deux valeurs dans supabase.js à la place des textes COLLE_ICI.
-   N'utilise jamais la clé service_role dans le navigateur.
-6) Dans Supabase > Authentication > URL Configuration, ajoute l'adresse locale de ton site
-   dans Site URL / Redirect URLs si nécessaire.
-7) Lance index.html avec l'extension Live Server de VS Code.
+Cette version reprend les fichiers que tu as fournis. Elle remet la mise en page de la première capture : grande barre latérale fixe avec le logo « m. », le menu vertical, le compte en bas, l'en-tête avec la date et le bouton de thème, puis un accueil avec message de bienvenue, citation et cartes.
 
-FONCTIONNALITES DE CETTE PREMIERE VERSION
-- Création de compte et connexion par e-mail/mot de passe.
-- Données personnelles sauvegardées dans Supabase.
-- Ramadan tracker, journal, vision board avec liens d'images,
-  lettres futures, objectifs, habitudes, humeur, espace spirituel,
-  gratitude, bucket list et citations quotidiennes.
-- Interface responsive et mode nuit.
+Toutes les rubriques présentes dans la deuxième version sont conservées dans le menu et le code : Ramadan Tracker, Secret Diary, Vision Board, Future Letter, Goals, Habit Tracker, Mood Tracker, Spiritual Journey, Gratitude, Bucket List, Daily Inspiration, Monthly Calendar, My Playlist, My Culture, My Quran Journey et Study Corner.
 
-A SAVOIR
-- Le journal est sauvegardé sur le compte connecté. La confidentialité repose sur
-  les règles RLS du fichier database.sql : exécute bien ce SQL.
-- La lettre future est masquée avant sa date d'ouverture dans l'interface.
-  Ce n'est pas encore un système d'envoi automatique de notification.
-- Pour une vraie mise en ligne, il faudra configurer les URL autorisées Supabase
-  et tester le parcours de confirmation d'e-mail.
-- Les images du vision board sont ajoutées par URL dans cette première version.
+INSTALLATION
+1. Fais une copie de sauvegarde de ton dossier actuel.
+2. Décompresse ce ZIP.
+3. Remplace les fichiers du projet par les fichiers contenus dans le ZIP.
+4. Ouvre avec Live Server et teste plusieurs rubriques.
+5. Si tout fonctionne, publie ensuite les fichiers modifiés sur GitHub.
+
+Ne lance pas database.sql : aucune modification de la base n'est nécessaire. La configuration Supabase est conservée. Les données existantes ne sont pas supprimées par ce changement de mise en page.
